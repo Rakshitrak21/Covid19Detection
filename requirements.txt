@@ -1,0 +1,10 @@
+numpy
+matplotlib
+opencv-python
+tensorflow
+scikit-learn
+albumentations
+nibabel
+streamlit
+keras
+Pillow
